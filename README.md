@@ -85,12 +85,12 @@ Every spring comes with values for each platform's API (mass = 1):
 
 ```bash
 # Clone into your project's .claude/skills directory
-git clone https://github.com/adrianmanea/mobile-design-system-skill.git .claude/skills/mobile-design-system
+git clone https://github.com/adrianmanea/reference-design-system-skill.git .claude/skills/mobile-design-system
 ```
 
 ```bash
 # Or install it for all projects
-git clone https://github.com/adrianmanea/mobile-design-system-skill.git ~/.claude/skills/mobile-design-system
+git clone https://github.com/adrianmanea/reference-design-system-skill.git ~/.claude/skills/mobile-design-system
 ```
 
 Or copy `SKILL.md` into `.claude/skills/mobile-design-system/`.
