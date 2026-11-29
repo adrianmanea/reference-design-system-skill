@@ -1,4 +1,4 @@
-# Mobile Design System Generator — Claude Code Skill
+# Reference Design System Generator — Mobile Claude Code Skill
 
 ### Generate a complete mobile design system — tokens, motion, components and guidelines — from any design reference
 
@@ -22,7 +22,7 @@ Mobile apps are defined as much by how they **move and feel** as by how they loo
 One command. Four documents. From any design reference.
 
 ```
-/mobile-design-system
+/reference-design-system
 ```
 
 ## What It Generates
@@ -85,21 +85,21 @@ Every spring comes with values for each platform's API (mass = 1):
 
 ```bash
 # Clone into your project's .claude/skills directory
-git clone https://github.com/adrianmanea/reference-design-system-skill.git .claude/skills/mobile-design-system
+git clone https://github.com/adrianmanea/reference-design-system-skill.git .claude/skills/reference-design-system
 ```
 
 ```bash
 # Or install it for all projects
-git clone https://github.com/adrianmanea/reference-design-system-skill.git ~/.claude/skills/mobile-design-system
+git clone https://github.com/adrianmanea/reference-design-system-skill.git ~/.claude/skills/reference-design-system
 ```
 
-Or copy `SKILL.md` into `.claude/skills/mobile-design-system/`.
+Or copy `SKILL.md` into `.claude/skills/reference-design-system/`.
 
 ## Usage
 
 ```
-/mobile-design-system                 # generates in current directory
-/mobile-design-system ./docs/design/  # custom output path
+/reference-design-system                 # generates in current directory
+/reference-design-system ./docs/design/  # custom output path
 ```
 
 Then provide your references: drag and drop screenshots, paste links, or describe the app's look and feel.

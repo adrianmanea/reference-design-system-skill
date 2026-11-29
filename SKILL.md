@@ -1,9 +1,9 @@
 ---
-name: mobile-design-system
+name: reference-design-system
 description: Generate a complete mobile app design system (design.md, design-motion.md, design-guidelines.md, design-components.md) from any reference materials — app screenshots, mockups, PDFs, links, descriptions, or existing iOS/Android/React Native/Flutter code. Covers tokens, light/dark themes, Dynamic Type, safe areas, animations, springs, transitions, haptics, gestures, platform conventions, components and screen patterns.
 ---
 
-# Mobile Design System Generator
+# Reference Design System Generator
 
 Analyze the user's design references (app screenshots, mockups, PDFs, links, text descriptions, or existing code) and generate a comprehensive 4-file design system for **mobile apps**: iOS, Android, or cross-platform (React Native, Flutter, Expo, KMP).
 
